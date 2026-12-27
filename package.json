@@ -1,0 +1,15 @@
+{
+  "name": "bridge-route-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node web/build.mjs --compile",
+    "bundle": "tsc --noEmit && node web/build.mjs",
+    "test": "node --test tests/parity.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  }
+}

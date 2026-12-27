@@ -1,0 +1,8 @@
+/target/
+/node_modules/
+.ruff_cache/
+__pycache__/
+.venv/
+/playwright-report/
+.DS_Store
+*.log

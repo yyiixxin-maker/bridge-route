@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.wasm binary
+docs/index.html linguist-generated=true
+benchmarks.csv linguist-generated=true
